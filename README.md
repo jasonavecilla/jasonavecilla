@@ -18,12 +18,12 @@
 
 ### `01` — WHOAMI
 
-Electrical Engineering student at **MFI Polytechnic Institute Inc.** building across hardware and full-stack web (`Python` · `JavaScript` · `TypeScript` · `React` · `Node.js`), bridging embedded systems with responsive web interfaces through collaborative builds.
+Electrical Engineering student at **MFI Polytechnic Institute Inc.** building across hardware and full-stack web (`Python` · `JavaScript` · `TypeScript` · `Ruby on Rails` · `React` · `Node.js`), bridging embedded systems with responsive web interfaces through collaborative builds.
 
 | Field | Details |
 | :--- | :--- |
 | **`FOCUS`** | Embedded Systems · IoT · Full-Stack Web Development |
-| **`ALUMNI`** | KodeGo Bootcamp · Chingu.io Voyages |
+| **`ALUMNI`** | Koda Camp · KodeGo Bootcamp · Chingu.io Voyages · Infinitech Training Center |
 | **`INSTITUTE`** | MFI Polytechnic Institute Inc. — Electrical Engineering |
 
 ---
@@ -78,8 +78,10 @@ Backend workforce directory and record management system built for structured CR
 | Timeline | Milestone |
 | :--- | :--- |
 | **`PRESENT`** | **MFI Polytechnic Institute Inc.** · *Electrical Engineering Student*<br/>Exploring embedded systems, IoT hardware integration, and full-stack software engineering |
+| **`2024`** | **Koda Camp** · *Ruby on Rails Bootcamp*<br/>Trained in full-stack MVC architecture, RESTful routing, relational database modeling, and rapid web application development |
 | **`ALUMNI`** | **Chingu.io Voyages** · *Tier 3 Team Developer*<br/>Shipped production team projects (Recipes App) using agile workflows and Git collaboration |
 | **`ALUMNI`** | **KodeGo** · *Full-Stack Web Development Bootcamp*<br/>Trained in end-to-end web architecture across frontend frameworks, REST APIs, and databases |
+| **`JAN 2023`** | **Infinitech Training Center** · *IT Support (PC Troubleshooting)*<br/>Completed 30-hour training covering hardware fundamentals, OS installation, diagnostics, repair, and system security |
 
 ---
 
@@ -87,11 +89,11 @@ Backend workforce directory and record management system built for structured CR
 
 | Category | Technologies |
 | :--- | :--- |
-| **`LANGUAGES`** | `Python` · `JavaScript` · `TypeScript` · `PHP` · `Ruby` · `Java` · `CSS` · `Markdown` |
+| **`LANGUAGES`** | `Python` · `JavaScript` · `TypeScript` · `Ruby` · `PHP` · `Java` · `CSS` · `Markdown` |
 | **`FRONTEND`** | `React` · `Vue.js` · `Vite` · `Tailwind CSS` · `Bootstrap` · `Three.js` · `Chakra` · `jQuery` · `Less` · `Chart.js` |
-| **`BACKEND`** | `Node.js` · `Express.js` · `Django` · `FastAPI` · `Flask` · `Laravel` · `CodeIgniter` |
+| **`BACKEND`** | `Ruby on Rails` · `Node.js` · `Express.js` · `Django` · `FastAPI` · `Flask` · `Laravel` · `CodeIgniter` |
 | **`DATABASES`** | `PostgreSQL` · `MySQL` · `MongoDB` · `SQLite` · `Firebase` |
-| **`HARDWARE`** | `Embedded Systems` · `IoT Prototyping` · `Electrical Engineering` |
+| **`HARDWARE`** | `Embedded Systems` · `IoT Prototyping` · `Electrical Engineering` · `PC Troubleshooting & Repair` · `OS Installation` |
 | **`TOOLING`** | `Git` · `GitHub` · `Figma` · `Windows Terminal` · `Netlify` |
 
 ---
