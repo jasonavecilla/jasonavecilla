@@ -1,13 +1,11 @@
 <div align="center">
 
-<!-- HEADER -->
-<p align="right"><sub><code>PORTFOLIO · INDEX NO. 001 &nbsp;|&nbsp; MANILA, PH · @JASONAVECILLA</code></sub></p>
+<!-- ANIMATED HEADER -->
+<img src="assets/header-dark.svg" width="100%" alt="Jason Avecilla"/>
 
-# Jason Avecilla
-**Electrical Engineering Student · Embedded Systems, IoT & Full-Stack Developer**
+<br/>
 
-`focus  → embedded systems · internet of things (IoT) · full-stack web applications`  
-`status → MFI Polytechnic Institute Inc. · KodeGo & Chingu.io Alumnus`
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=3000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=650&height=30&lines=Building+Embedded+Systems+%26+IoT+Prototypes;Shipping+Full-Stack+Web+Applications;Electrical+Engineering+%40+MFI+Polytechnic+Institute" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -61,6 +59,10 @@ Backend workforce directory and record management system built for structured CR
 ### `03` — CONTRIBUTION TELEMETRY
 
 <div align="center">
+
+<img src="assets/telemetry-dark.svg" width="100%" alt="Telemetry"/>
+
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jasonavecilla&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area_color=ffffff&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY"/>
