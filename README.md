@@ -1,17 +1,23 @@
-<div align="center">
+![Jason Avecilla, Kurente Labs: web and app developer studying electrical engineering](banner.png)
 
-<!-- ANIMATED HEADER -->
-<img src="assets/header-dark.svg" width="100%" alt="Jason Avecilla"/>
+I build websites and apps, and I’m learning to design the electrical systems of real buildings.
 
-<br/>
+### ⚡ What I do
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=3000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=650&height=30&lines=Building+Embedded+Systems+%26+IoT+Prototypes;Shipping+Full-Stack+Web+Applications;Electrical+Engineering+%40+MFI+Polytechnic+Institute" alt="Typing SVG" /></a>
+| 💻 Web and app development | 🔌 Electrical studies |
+|---|---|
+| Websites and apps that people can open and use. | Floor plans, lighting layouts, load and voltage drop. |
 
-<br/>
+### 🎓 Education
 
-<a href="https://github.com/jasonavecilla"><img src="https://img.shields.io/badge/GITHUB-0d1117?style=flat-square&logo=github&logoColor=ffffff" alt="GitHub"/></a>
-<a href=" https://devportfolio-jasonguerrero.vercel.app/   "><img src="https://img.shields.io/badge/LIVE_DEMO-0d1117?style=flat-square" alt="Live Demo"/></a>
+- **MFI Polytechnic Institute**, 2-year ladderized course
+- **Technological Institute of the Philippines**, ladderized pathway
 
-</div>
+### 🏠 Featured project
 
----
+**Recomono Residence, Antipolo City.** My first residential electrical project: a two-storey house, drawn in AutoCAD.
+
+### ✉️ Get in touch
+
+[![Email](https://img.shields.io/badge/Email-ffb547?style=for-the-badge&logo=gmail&logoColor=06172b)](mailto:avecillajason77@gmail.com)
+[![Messenger](https://img.shields.io/badge/Messenger-06172b?style=for-the-badge&logo=messenger&logoColor=ffb547)](https://m.me/61589819661273)
